@@ -44,6 +44,7 @@ lua <<EOF
     },
     window = {
       completion = cmp.config.window.bordered({
+        border = 'rounded',
         winhighlight = "Normal:Normal,FloatBorder:CmpBorder,CursorLine:CmpSelect,Search:None",
       }),
       documentation = cmp.config.window.bordered(),
